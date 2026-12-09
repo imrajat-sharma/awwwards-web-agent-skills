@@ -48,7 +48,3 @@ Run this command in your React or Next.js project root to download the kit into 
 
 ```bash
 npx degit <your-username>/awwwards-web-agent-kit .agent/
-=======
-# awwwards-web-agent-skills
-Context-locked Markdown governance kit for AI coding agents (Claude Code, Cursor, Windsurf) to build Awwwards-grade React sites with built-in SEO, OWASP security &amp; Web Vitals.
->>>>>>> ab431f8df42d1097a4d9e75b37446e108ce70cc8

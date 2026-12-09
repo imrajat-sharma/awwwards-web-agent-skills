@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Awwwards Web Agent Skills
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)

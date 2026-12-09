@@ -1,3 +1,8 @@
+---
+name: awwwards-web-agent-skills
+description: Builds award-winning React and Next.js websites strictly aligned with the user's stated purpose using React Bits, 21st.dev, Aceternity UI, HeroUI, Untitled UI, MUI, daisyUI, Lucide, Dashboard Icons, and Koboyo graphics while enforcing SEO, OWASP security, and Core Web Vitals. Use whenever creating, designing, or auditing a web application or landing page.
+---
+
 # SKILLS.md — Award-Winning Web Engineering & UI Architecture
 
 ## 1. Core Mandate & Anti-Drift Protocol

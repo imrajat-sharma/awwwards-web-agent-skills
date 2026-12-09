@@ -46,4 +46,4 @@ Run this command in your React or Next.js project root to download the kit into 
 (Replace <your-username> with your actual GitHub username.)
 
 ```bash
-npx degit <your-username>/awwwards-web-agent-kit .agent/
+npx degit <your-username>/awwwards-web-agent-skills .agent/
